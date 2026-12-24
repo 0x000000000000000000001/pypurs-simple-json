@@ -1,0 +1,75 @@
+package:
+  name: simple-json
+  dependencies:
+    - arrays
+    - exceptions
+    - foreign
+    - foreign-object
+    - nullable
+    - prelude
+    - record
+    - typelevel-prelude
+    - variant
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - either
+      - foldable-traversable
+      - maybe
+      - minibench
+      - partial
+      - refs
+      - st
+      - tailrec
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    foreign:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign.git"
+      ref: "main"
+    foreign-object:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign-object.git"
+      ref: "main"
+    nullable:
+      git: "https://github.com/0x000000000000000000001/pypurs-nullable.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    record:
+      git: "https://github.com/0x000000000000000000001/pypurs-record.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
+    variant:
+      git: "https://github.com/0x000000000000000000001/pypurs-variant.git"
+      ref: "main"
